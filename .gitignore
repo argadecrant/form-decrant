@@ -1,0 +1,16 @@
+# Dependency (proyek ini tanpa build step, jaga-jaga kalau nanti pakai npm)
+node_modules/
+
+# Editor & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# File sementara / hasil validasi
+*.tmp.*
+check.tmp.*
+validate.tmp.*
+validate.out.txt
+*.log

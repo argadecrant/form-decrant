@@ -1,0 +1,33 @@
+/* ============================================================
+   DECRANT — Global styles (di luar utility Tailwind)
+   ------------------------------------------------------------
+   Sengaja dibuat minimal: seluruh tampilan tetap memakai utility
+   Tailwind yang sama persis seperti sebelumnya, sehingga visual
+   tidak berubah sama sekali.
+
+   Catatan penting:
+   Play CDN (cdn.tailwindcss.com) TIDAK bisa meng-compile `@apply`
+   pada file CSS eksternal. Kalau butuh `@apply`, pakai
+   <style type="text/tailwindcss"> di dalam index.html, atau
+   migrasi ke build Tailwind CLI.
+   ============================================================ */
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+/* Hormati preferensi pengguna yang mematikan animasi (aksesibilitas) */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
